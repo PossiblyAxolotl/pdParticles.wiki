@@ -1,5 +1,3 @@
-# Introduction
-
 # Setup
 1. Download the newest version of pdParticles from the code tab.
 
