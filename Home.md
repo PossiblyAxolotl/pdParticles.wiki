@@ -4,8 +4,6 @@ I haven't got much to say here but if you have any questions please feel free to
 
 # Table of Contents
 ### Getting Started
-[Introduction](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#introduction) - Intro to pdParticles
-
 [Setup](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#setup) - How to install
 
 [Making a Particle](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#making-a-particle) - How to make your first particle system
