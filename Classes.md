@@ -101,16 +101,31 @@ Only used by [Particles.modes.LOOP](#modes)
 Returns all 4 values. x1 and y1 for the top left corner, x2 and y2 for the bottom right.
 ### setBounds(x1, y1, x2, y2)
 Sets the edges that particles from that system will loop around.
+## update()
+Updates and draws that particle system.
+
+## clearParticles()
+Clears all particles from that particle system.
+
+## getParticles()
+|Property|Default value|
+|----|-----|
+|particles|{}|
+
+Returns a table of all particles currently in that system.
+
+## create(amount) / add(amount)
+Creates the specified amount of particles with the current parameters.
 # Particles
 
 ### modes
 All particle modes, set with setMode(Particles.modes.MODENAME).
 |Property|Description|Value|
 |----|-----|-----|
-|DISAPPEAR|Particles will move as long as their lifetime is > 0. (Lifetime decreases by .1 evey frame)|0|
-|DECAY|Particles will move as long as their size is > 0. (Size decreases by decay every frame)|1|
-|LOOP|Particles will not disappear unless clearParticles or [clearAll](#clearall) is called. If bounds are given, particles will loop between them.|2|
-|STAY|Particles will not disappear unless clearParticles or [clearAll](#clearall) is called.|3|
+|DISAPPEAR|Particles will move as long as their lifetime is > 0. ([Lifespan](#lifespan) decreases by .1 evey frame)|0|
+|DECAY|Particles will move as long as their size is > 0. ([Size](#size) decreases by [decay](#decay) every frame)|1|
+|LOOP|Particles will not disappear unless [clearParticles](#clearParticles) or [clearAll](#clearall) is called. If bounds are given, particles will loop between them.|2|
+|STAY|Particles will not disappear unless [clearParticles](#clearParticles) or [clearAll](#clearall) is called.|3|
 
 ### update()
 Updates all particle systems.
