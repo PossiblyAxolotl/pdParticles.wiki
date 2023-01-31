@@ -132,7 +132,7 @@ All particle modes, set with [setMode](#Mode)(Particles.modes.MODENAME).
 |DISAPPEAR|Particles will move as long as their lifetime is > 0. ([Lifespan](#lifespan) decreases by .1 evey frame)|0|
 |DECAY|Particles will move as long as their size is > 0. ([Size](#size) decreases by [decay](#decay) every frame)|1|
 |LOOP|Particles will not disappear unless [clearParticles](#clearParticles) or [clearAll](#clearall) is called. If bounds are given, particles will loop between them.|2|
-|STAY|Particles will not disappear unless [clearParticles](#clearParticles) or [clearAll](#clearall) is called.|3|
+|STAY|Particles will not disappear unless [clearParticles](#clearParticles) is called, [clearAll](#clearall) is called, or, if bounds are given, when they leave them.|3|
 
 ### update()
 Updates all particle systems.
