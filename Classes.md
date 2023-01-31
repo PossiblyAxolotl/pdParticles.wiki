@@ -9,8 +9,6 @@ Particle is the base class for all particle systems. ParticleCircle and Particle
 
 ### getPos()
 Returns the particle system's X and Y position. 
-
-Ex: `local x, y = Particle:getPos()`
 ### moveTo(x, y)
 Moves the particle system to the specified x and y.
 ### moveBy(x, y)
@@ -23,8 +21,6 @@ Moves the particle system by the specified x and y.
 |max|10|
 ### getSize()
 Returns the minimum and maximum size particles from that system can be. 
-
-Ex: `local min, max = Particle:getSize()`
 ### setSize(min, max) / setSize(size)
 Sets the minimum and maximum possible size particles from that system can be or sets the exact size of all particles from that system.
 
@@ -47,8 +43,6 @@ Sets the minimum and maximum angle particles from that system can move towards o
 |max|1|
 ### getSpeed()
 Returns the minimum and maximum possible speed of particles from that system.
-
-Ex: `local min, max = Particle:getSpeed()`
 ### setSpeed(min, max) / setSpeed(speed)
 Sets the minimum and maximum possible speed of particles from that system or sets the speed of all particles from that system.
 
@@ -62,20 +56,58 @@ A value of 0 means the particles will be filled in completely
 
 ### getThickness()
 Returns the minimum and maximum thickness of the lines drawing the shapes from that particle system. 
-
-Ex: `local min, max = Particle:getThickness`
 ### setThickness(min, max) / setThickness(thickness)
 Sets the minimum and maximum thickness of the lines drawing the shapes from that particle system or sets the thickness of all lines drawing the shapes from that particle system.
+
+## Mode
+|Property|Default value|
+|----|-----|
+|mode|[Particles.modes.DISAPPEAR](#modes)|
+### getMode()
+Returns the current mode as a value from 0 to 3.
+### setMode([mode](#modes))
+Sets the current mode of that particle system to the specified value.
+## Lifespan
+Only used by [Particles.modes.DISAPPEAR](#modes)
+|Property|Default value|
+|----|-----|
+|min|1|
+|max|1|
+### getLifespan()
+Returns the minimum and maximum lifespan particles from that system may last for
+### setLifespan(min, max) / setLifespan(lifespan)
+Sets the minimum and maximum lifespan of particles from that system or the lifespan of all particles from that system.
+## Decay
+Only used by [Particles.modes.DECAY](#modes)
+|Property|Default value|
+|----|-----|
+|decay|1|
+### getDecay()
+Returns how much particles decay by every frame.
+### setDecay(decay)
+Sets how much particles decay by every frame.
+## Bounds
+Only used by [Particles.modes.LOOP](#modes)
+|Property|Default value|
+|----|-----|
+|x1|0|
+|y1|0|
+|x2|0|
+|y2|0|
+### getBounds()
+Returns all 4 values. x1 and y1 for the top left corner, x2 and y2 for the bottom right.
+###setBounds(x1, y1, x2, y2)
+Sets the edges that particles from that system will loop around.
 # Particles
 
 ### modes
 All particle modes, set with setMode(Particles.modes.MODENAME).
-|Property|Description|
-|----|-----|
-|DISAPPEAR|Particles will move as long as their lifetime is > 0. (Lifetime decreases by .1 evey frame)|
-|DECAY|Particles will move as long as their size is > 0. (Size decreases by decay every frame)|
-|LOOP|Particles will not disappear unless clearParticles or [clearAll](#clearall) is called. If bounds are given, particles will loop between them.|
-|BOUNCE|Particles will not disappear unless clearParticles or [clearAll](#clearall) is called. If bounds are given, particles will bounce between them.|
+|Property|Description|Value|
+|----|-----|-----|
+|DISAPPEAR|Particles will move as long as their lifetime is > 0. (Lifetime decreases by .1 evey frame)|0|
+|DECAY|Particles will move as long as their size is > 0. (Size decreases by decay every frame)|1|
+|LOOP|Particles will not disappear unless clearParticles or [clearAll](#clearall) is called. If bounds are given, particles will loop between them.|2|
+|STAY|Particles will not disappear unless clearParticles or [clearAll](#clearall) is called.|3|
 
 ### update()
 Updates all particle systems.
