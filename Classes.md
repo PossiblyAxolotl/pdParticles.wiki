@@ -61,7 +61,14 @@ A value of 0 means the particles will be filled in completely
 Returns the minimum and maximum thickness of the lines drawing the shapes from that particle system. 
 ### setThickness(min, max) / setThickness(thickness)
 Sets the minimum and maximum thickness of the lines drawing the shapes from that particle system or sets the thickness of all lines drawing the shapes from that particle system.
-
+## Colour
+|Property|Default value|
+|----|-----|
+|colour|playdate.graphics.kColorBlack|
+### getClr()
+Returns the current colour as an int.
+### setClr([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor))
+Sets the colour of the particles from that system.
 ## Mode
 |Property|Default value|
 |----|-----|
