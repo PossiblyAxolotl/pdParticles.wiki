@@ -126,7 +126,7 @@ Creates the specified amount of particles with the current parameters.
 # Particles
 
 ### modes
-All particle modes, set with setMode(Particles.modes.MODENAME).
+All particle modes, set with [setMode](#Mode)(Particles.modes.MODENAME).
 |Property|Description|Value|
 |----|-----|-----|
 |DISAPPEAR|Particles will move as long as their lifetime is > 0. ([Lifespan](#lifespan) decreases by .1 evey frame)|0|
