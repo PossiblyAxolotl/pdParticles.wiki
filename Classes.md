@@ -1,6 +1,10 @@
 # Particle, ParticleCircle, ParticlePoly
 Particle is the base class for all particle systems. ParticleCircle and ParticlePoly inherit from it.
 
+If a function returns multiple values you can get all of them as variables like this:
+
+`local x, y = Particle:getPos()` or `local x1, y1, x2, y2 = Particle:getBounds`
+
 ## Position
 |Property|Default value|
 |----|-----|
@@ -32,7 +36,6 @@ Sets the minimum and maximum possible size particles from that system can be or 
 ### getSpread()
 Returns the minimum and maximum angle particles from that system can move towards.
 
-Ex: `local min, max = Particle:getSpread()`
 ### setSpread(min, max) / setSpread(angle)
 Sets the minimum and maximum angle particles from that system can move towards or sets the only angle particles from that system can move towards.
 
