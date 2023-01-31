@@ -4,6 +4,6 @@ I haven't got much to say here but if you have any questions please feel free to
 
 # Table of Contents
 ## Getting Started
-(Introduction)[https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#introduction]
-(Setup)[https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#setup]
-(Making a Particle)[https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#making-a-particle]
+[Introduction](9https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#introduction)
+[Setup](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#setup)
+[Making a Particle](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#making-a-particle)
