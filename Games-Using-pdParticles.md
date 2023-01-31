@@ -1,0 +1,14 @@
+# Here's a list of games that use pdParticles
+If I'm missing any let me know with my contact info on the footer at the bottom of the page.
+
+[A Deep Dive](https://possiblyaxolotl.itch.io/a-deep-dive)
+
+![adDdZt](https://user-images.githubusercontent.com/76883695/215888578-5c24134a-f8d1-48dc-9ad3-360d80beda6a.gif)
+
+[Rocket Bytes](https://possiblyaxolotl.itch.io/rocketbytes)
+
+![MQlfH0](https://user-images.githubusercontent.com/76883695/215888232-99bfce9e-17dd-4a43-823b-bd6fc45d037a.gif)
+
+[Shopping Spree](https://possiblyaxolotl.itch.io/shopping-spree)
+
+![WBFY8V](https://user-images.githubusercontent.com/76883695/215888510-37117bfe-ee91-4b46-a821-bf21f539485c.gif)
