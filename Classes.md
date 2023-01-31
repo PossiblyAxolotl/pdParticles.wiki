@@ -1,7 +1,5 @@
-# Particle
-The base class for all particle systems.
-
-## ParticleCircle
+# Particle, ParticleCircle, ParticlePoly
+Particle is the base class for all particle systems. ParticleCircle and ParticlePoly inherit from it.
 
 # Particles
 
