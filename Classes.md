@@ -99,7 +99,7 @@ Only used by [Particles.modes.LOOP](#modes)
 |y2|0|
 ### getBounds()
 Returns all 4 values. x1 and y1 for the top left corner, x2 and y2 for the bottom right.
-###setBounds(x1, y1, x2, y2)
+### setBounds(x1, y1, x2, y2)
 Sets the edges that particles from that system will loop around.
 # Particles
 
