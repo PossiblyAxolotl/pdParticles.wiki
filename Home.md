@@ -12,3 +12,6 @@ I haven't got much to say here but if you have any questions please feel free to
 [Particle, ParticleCircle, ParticlePoly](https://github.com/PossiblyAxolotl/pdParticles/wiki/Classes#particle-particlecircle-particlepoly) - Particle systems
 
 [Particles](https://github.com/PossiblyAxolotl/pdParticles/wiki/Classes#particles) - Global consts & functions for all particle systems
+
+### Games Using pdParticles
+[Games list](https://github.com/PossiblyAxolotl/pdParticles/wiki/Games-Using-pdParticles) - List of all known games using pdParticles
