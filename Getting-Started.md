@@ -32,4 +32,4 @@ This will create an effect that looks something like this:
 
 There is a lot more you can do with this library, currently only with circles but I hope to implement polygons soon.
 
-![playdate-20230131-145305](https://user-images.githubusercontent.com/76883695/215880654-ed14f212-2095-488e-8eda-527f49ab4170.gif)
+https://user-images.githubusercontent.com/76883695/215884474-b5b7fdcc-62dd-4348-9ee1-3d5f2a023697.mp4
