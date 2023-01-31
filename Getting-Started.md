@@ -30,6 +30,6 @@ This will create an effect that looks something like this:
 
 ![playdate-20230131-144652](https://user-images.githubusercontent.com/76883695/215879473-da36c571-96ee-4474-af32-86ec2bf41116.gif)
 
-There is a lot more you can do with this library, currently only with circles but I hope to implement polygons soon.
+There is a lot more you can do with this library with things like ParticlePolys and ParticleImages (coming eventually) so I hope you have fun messing with this
 
-![playdate-20230131-145305](https://user-images.githubusercontent.com/76883695/215885119-a0034658-2a54-4a1f-83bb-0d0ab0beff1d.gif)
+![playdate-20230131-174818](https://user-images.githubusercontent.com/76883695/215910386-b4ba7c0c-520d-4ac7-8102-6641cd56cadc.gif)
