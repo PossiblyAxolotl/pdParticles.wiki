@@ -4,6 +4,7 @@ Particle is the base class for all particle systems. ParticleCircle and Particle
 # Particles
 
 ### modes
+All particle modes, set with setMode(Particles.modes.MODENAME).
 |Property|Description|
 |----|-----|
 |DISAPPEAR|Particles will move as long as their lifetime is > 0. (Lifetime decreases by .1 evey frame)|
