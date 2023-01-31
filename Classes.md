@@ -1,4 +1,4 @@
-# Particle, ParticleCircle, (_ParticlePoly soon™️_)
+# Particle, ParticleCircle, (_ParticlePoly, ParticleImage soon™️_)
 Particle is the base class for all particle systems. ParticleCircle and ParticlePoly inherit from it.
 
 If a function returns multiple values you can get all of them as variables like this:
