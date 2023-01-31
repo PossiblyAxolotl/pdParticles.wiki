@@ -65,9 +65,9 @@ Sets the minimum and maximum thickness of the lines drawing the shapes from that
 |Property|Default value|
 |----|-----|
 |colour|playdate.graphics.kColorBlack|
-### getClr()
+### getColor() / getColour()
 Returns the current colour as an int.
-### setClr([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor))
+### setColor([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor)) / setColour([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor))
 Sets the colour of the particles from that system.
 ## Mode
 |Property|Default value|
