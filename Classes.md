@@ -78,7 +78,7 @@ Returns the current mode as a value from 0 to 3.
 ### setMode([mode](#modes))
 Sets the current mode of that particle system to the specified value.
 ## Lifespan
-Only used by [Particles.modes.DISAPPEAR](#modes)
+Only used by [Particles.modes.DISAPPEAR & Particles.modes.STAY](#modes)
 |Property|Default value|
 |----|-----|
 |min|1|
