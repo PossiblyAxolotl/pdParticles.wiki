@@ -8,4 +8,9 @@ I haven't got much to say here but if you have any questions please feel free to
 
 [Setup](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#setup) - How to install
 
-[Making a Particle](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#making-a-particle) - How to make your first particle
+[Making a Particle](https://github.com/PossiblyAxolotl/pdParticles/wiki/Getting-Started#making-a-particle) - How to make your first particle system
+
+### Classes
+[Particle, ParticleCircle, ParticlePoly](https://github.com/PossiblyAxolotl/pdParticles/wiki/Classes#particle-particlecircle-particlepoly) - Particle systems
+
+[Particles](https://github.com/PossiblyAxolotl/pdParticles/wiki/Classes#particles) - Global consts & functions for all particle systems
