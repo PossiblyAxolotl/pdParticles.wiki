@@ -1,10 +1,24 @@
-# Particle, ParticleCircle, (_ParticlePoly, ParticleImage soon™️_)
+# Particle, ParticleCircle
 Particle is the base class for all particle systems. ParticleCircle and ParticlePoly inherit from it.
 
 If a function returns multiple values you can get all of them as variables like this:
 
 `local x, y = Particle:getPos()` or `local x1, y1, x2, y2 = Particle:getBounds`
+## update()
+Updates and draws that particle system.
 
+## clearParticles()
+Clears all particles from that particle system.
+
+## getParticles()
+|Property|Default value|
+|----|-----|
+|particles|{}|
+
+Returns a table of all particles currently in that system.
+
+## create(amount) / add(amount)
+Creates the specified amount of particles with the current parameters.
 ## Position
 |Property|Default value|
 |----|-----|
@@ -108,21 +122,29 @@ Only used by [Particles.modes.LOOP](#modes)
 Returns all 4 values. x1 and y1 for the top left corner, x2 and y2 for the bottom right.
 ### setBounds(x1, y1, x2, y2)
 Sets the edges that particles from that system will loop around.
-## update()
-Updates and draws that particle system.
 
-## clearParticles()
-Clears all particles from that particle system.
-
-## getParticles()
+# ParticlePoly
+ParticlePoly inherits from [Particle](#particle-particlecircle) so all [Particle](#particle-particlecircle) functions also work with ParticlePolys.
+## Angular
+### getAngular()
 |Property|Default value|
 |----|-----|
-|particles|{}|
+|min|0|
+|max|0|
 
-Returns a table of all particles currently in that system.
+Returns the possible angular velocity of particles spawned by that particle system.
+### setAngular(min, max) / setAngular(angular)
+Set the minimum and maximum angular velocity for particles from that particle system or the angular velocity of all particles in the system.
+## Points
+### getPoints()
+|Property|Default value|
+|----|-----|
+|min|3|
+|max|3|
 
-## create(amount) / add(amount)
-Creates the specified amount of particles with the current parameters.
+Returns the possible angular velocity of particles spawned by that particle system.
+### setPoints(min, max) / setPoints(points)
+Set the minimum and maximum amount of points for particles from that particle system or the amount of points for all particles in the system.
 # Particles
 
 ### modes
