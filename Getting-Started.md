@@ -26,6 +26,8 @@ The particle mode decides whether the particle will disappear or stay until remo
 
 Finally I will set the speed the particles move at. This one can also take in a range. `p:setSpeed(3, 7)`
 
+Now we can spawn our particle by typing `p:add(20)` to create 20 particles with those parameters and call `p:update` every frame to update the particles. If you have multiple systems you can also call `Particles:update()` instead to update all of them.
+
 This will create an effect that looks something like this:
 
 ![playdate-20230131-144652](https://user-images.githubusercontent.com/76883695/215879473-da36c571-96ee-4474-af32-86ec2bf41116.gif)
