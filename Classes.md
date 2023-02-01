@@ -92,7 +92,7 @@ Returns the current mode as a value from 0 to 3.
 ### setMode([mode](#modes))
 Sets the current mode of that particle system to the specified value.
 ## Lifespan
-Only used by [Particles.modes.DISAPPEAR & Particles.modes.STAY](#modes)
+Only used by [Particles.modes.DISAPPEAR](#modes)
 |Property|Default value|
 |----|-----|
 |min|1|
@@ -111,7 +111,7 @@ Returns how much particles decay by every frame.
 ### setDecay(decay)
 Sets how much particles decay by every frame.
 ## Bounds
-Only used by [Particles.modes.LOOP](#modes)
+Only used by [Particles.modes.LOOP & Particles.modes.STAY](#modes)
 |Property|Default value|
 |----|-----|
 |x1|0|
