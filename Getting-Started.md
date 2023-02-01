@@ -1,9 +1,9 @@
 # Setup
 1. Download the newest version of pdParticles from the code tab.
 
-2. Add pdParticles to the root directory of your project.
+2. Add pdParticles.lua to the same directory as your main.lua file.
 
-3. In your 'main.lua' file add:
+3. In your main.lua file add:
 
 `import "CoreLibs/graphics"`
 
