@@ -34,4 +34,6 @@ This will create an effect that looks something like this:
 
 There is a lot more you can do with this library with things like ParticlePolys and ParticleImages (coming eventually) so I hope you have fun messing with this
 
-![playdate-20230131-174818](https://user-images.githubusercontent.com/76883695/215910386-b4ba7c0c-520d-4ac7-8102-6641cd56cadc.gif)
+![playdate-20230201-000033](https://user-images.githubusercontent.com/76883695/215965169-3f23262a-8857-46ce-b694-05637c384712.gif)
+
+(this video is taken from one of the example projects [here!](https://github.com/PossiblyAxolotl/pdParticles/tree/main/Examples/Particle%20Player))
