@@ -1,5 +1,5 @@
 # Particle, ParticleCircle
-Particle is the base class for all particle systems. ParticleCircle and ParticlePoly inherit from it.
+Particle is the base class for all particle systems. ParticleCircle is a basic particle system type that can draw circles.
 
 If a function returns multiple values you can get all of them as variables like this:
 
@@ -146,7 +146,7 @@ Returns all 4 values. x1 and y1 for the top left corner, x2 and y2 for the botto
 Sets the edges that particles from that system will loop around.
 
 # ParticlePoly
-ParticlePoly inherits from [Particle](#particle-particlecircle) so all [Particle](#particle-particlecircle) functions also work with ParticlePolys.
+ParticlePoly inherits from [Particle](#particle-particlecircle) so all [Particle](#particle-particlecircle) functions also work with ParticlePolys. ParticlePolys are used to draw shapes with a specific amount of points.
 ## Angular
 The angular velocity of particles from a particle system.
 ### getAngular()
@@ -169,6 +169,47 @@ The amount of points making up the particle system's shapes.
 Returns the amount of points making up the particle system's shapes.
 ### setPoints(min, max) / setPoints(points)
 Set the minimum and maximum amount of points for particles from that particle system or the amount of points for all particles in the system.
+
+# ParticleImage, ParticleImageBasic
+ParticleImages and ParticleImageBasics are both used to draw regular images as particles. ParticleImage is capable of rotating images while ParticleImageBasic is more performant. All [Particle](#particle-particlecircle) functions work for ParticleImages.
+
+## Angular
+The angular velocity of particles from a particle system. Does not affect ParticleImageBasics
+### getAngular()
+|Property|Default value|
+|----|-----|
+|min|0|
+|max|0|
+
+Returns the possible angular velocity of particles spawned by that particle system.
+### setAngular(min, max) / setAngular(angular)
+Set the minimum and maximum angular velocity for particles from that particle system or the angular velocity of all particles in the system.
+
+## Image
+The image for all particles from that system.
+### getImage()
+|Property|Default Value|
+|----|----|
+|image|[image](https://sdk.play.date/1.12.3/Inside%20Playdate.html#f-graphics.image.new-path)|
+
+Returns the current image for the system's particles.
+
+### setImage(image)
+Sets the current image for the system's particles. Sets the current imageTable to nil.
+
+## ImageTable
+Multiple images to randomly be chosen from as a particle's image.
+
+### getImageTable()
+|Property|Default Value|
+|----|----|
+|table|nil|
+
+Returns the current imageTable used by the particle system.
+
+### setImageTable(table)
+Sets the particle system's imageTable to table. Sets the particle system's image to nil.
+
 # Particles
 
 ### modes
