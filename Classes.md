@@ -20,105 +20,127 @@ Returns a table of all particles currently in that system.
 ## create(amount) / add(amount)
 Creates the specified amount of particles with the current parameters.
 ## Position
+The position of the particle system.
+
+### getPos()
 |Property|Default value|
 |----|-----|
 |x|0|
 |y|0|
 
-### getPos()
-Returns the particle system's X and Y position. 
+Returns the particle system's x and y position. 
 ### moveTo(x, y)
 Moves the particle system to the specified x and y.
 ### moveBy(x, y)
 Moves the particle system by the specified x and y.
 
 ## Size
+The size of particles from a particle system.
+### getSize()
 |Property|Default value|
 |----|-----|
 |min|1|
 |max|1|
-### getSize()
+
 Returns the minimum and maximum size particles from that system can be. 
 ### setSize(min, max) / setSize(size)
 Sets the minimum and maximum possible size particles from that system can be or sets the exact size of all particles from that system.
 
 ## Spread
+The angle at which particles can spread from the system.
+### getSpread()
 |Property|Default value|
 |----|-----|
 |min|0°|
 |max|359°|
-### getSpread()
+
 Returns the minimum and maximum angle particles from that system can move towards.
 
 ### setSpread(min, max) / setSpread(angle)
 Sets the minimum and maximum angle particles from that system can move towards or sets the only angle particles from that system can move towards.
 
 ## Speed
+The speed particles from that system can move at.
+### getSpeed()
 |Property|Default value|
 |----|-----|
 |min|1|
 |max|1|
-### getSpeed()
+
 Returns the minimum and maximum possible speed of particles from that system.
 ### setSpeed(min, max) / setSpeed(speed)
 Sets the minimum and maximum possible speed of particles from that system or sets the speed of all particles from that system.
 
 ## Thickness
+The thickness of the lines drawing a particle.
+
+A value of 0 means the particles will be filled in completely
+### getThickness()
 |Property|Default value|
 |----|-----|
 |min|0|
 |max|0|
 
-A value of 0 means the particles will be filled in completely
-
-### getThickness()
 Returns the minimum and maximum thickness of the lines drawing the shapes from that particle system. 
 ### setThickness(min, max) / setThickness(thickness)
 Sets the minimum and maximum thickness of the lines drawing the shapes from that particle system or sets the thickness of all lines drawing the shapes from that particle system.
 ## Colour
+The colour of a particle system's particles.
+### getColor() / getColour()
 |Property|Default value|
 |----|-----|
-|colour|playdate.graphics.kColorBlack|
-### getColor() / getColour()
+|colour|[playdate.graphics.kColorBlack](https://sdk.play.date/1.12.3/#f-graphics.setColor)|
+
 Returns the current colour as an int.
 ### setColor([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor)) / setColour([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor))
 Sets the colour of the particles from that system.
 ## Mode
+The particle draw mode of a particle system.
+### getMode()
 |Property|Default value|
 |----|-----|
 |mode|[Particles.modes.DISAPPEAR](#modes)|
-### getMode()
+
 Returns the current mode as a value from 0 to 3.
 ### setMode([mode](#modes))
 Sets the current mode of that particle system to the specified value.
 ## Lifespan
+How long a particle will live for
+
 Only used by [Particles.modes.DISAPPEAR](#modes)
+### getLifespan()
 |Property|Default value|
 |----|-----|
 |min|1|
 |max|1|
-### getLifespan()
+
 Returns the minimum and maximum lifespan particles from that system may last for
 ### setLifespan(min, max) / setLifespan(lifespan)
 Sets the minimum and maximum lifespan of particles from that system or the lifespan of all particles from that system.
 ## Decay
+How much a particle will decay by per frame.
+
 Only used by [Particles.modes.DECAY](#modes)
+### getDecay()
 |Property|Default value|
 |----|-----|
 |decay|1|
-### getDecay()
+
 Returns how much particles decay by every frame.
 ### setDecay(decay)
 Sets how much particles decay by every frame.
 ## Bounds
+The boundaries for certain particle modes.
+
 Only used by [Particles.modes.LOOP & Particles.modes.STAY](#modes)
+### getBounds()
 |Property|Default value|
 |----|-----|
 |x1|0|
 |y1|0|
 |x2|0|
 |y2|0|
-### getBounds()
+
 Returns all 4 values. x1 and y1 for the top left corner, x2 and y2 for the bottom right.
 ### setBounds(x1, y1, x2, y2)
 Sets the edges that particles from that system will loop around.
@@ -126,6 +148,7 @@ Sets the edges that particles from that system will loop around.
 # ParticlePoly
 ParticlePoly inherits from [Particle](#particle-particlecircle) so all [Particle](#particle-particlecircle) functions also work with ParticlePolys.
 ## Angular
+The angular velocity of particles from a particle system.
 ### getAngular()
 |Property|Default value|
 |----|-----|
@@ -136,13 +159,14 @@ Returns the possible angular velocity of particles spawned by that particle syst
 ### setAngular(min, max) / setAngular(angular)
 Set the minimum and maximum angular velocity for particles from that particle system or the angular velocity of all particles in the system.
 ## Points
+The amount of points making up the particle system's shapes.
 ### getPoints()
 |Property|Default value|
 |----|-----|
 |min|3|
 |max|3|
 
-Returns the possible angular velocity of particles spawned by that particle system.
+Returns the amount of points making up the particle system's shapes.
 ### setPoints(min, max) / setPoints(points)
 Set the minimum and maximum amount of points for particles from that particle system or the amount of points for all particles in the system.
 # Particles
