@@ -35,8 +35,8 @@ Moves the particle system by the specified x and y.
 ## Size
 |Property|Default value|
 |----|-----|
-|min|10|
-|max|10|
+|min|1|
+|max|1|
 ### getSize()
 Returns the minimum and maximum size particles from that system can be. 
 ### setSize(min, max) / setSize(size)
