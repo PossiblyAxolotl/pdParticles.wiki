@@ -1,11 +1,12 @@
-# Particle, ParticleCircle
-Particle is the base class for all particle systems. ParticleCircle is a basic particle system type that can draw circles.
-
 If a function returns multiple values you can get all of them as variables like this:
 
-`local x, y = Particle:getPos()` or `local x1, y1, x2, y2 = Particle:getBounds`
+`local x, y = Particle:getPos()` or `local x1, y1, x2, y2 = Particle:getBounds()`
+
+Arguments in [square brackets] are optional. For example, in `setSize(min[, max])` max is optional
 ## update()
 Updates and draws that particle system.
+# Particle, ParticleCircle
+Particle is the base class for all particle systems. ParticleCircle is a basic particle system type that can draw circles.
 
 ## clearParticles()
 Clears all particles from that particle system.
@@ -43,8 +44,8 @@ The size of particles from a particle system.
 |max|1|
 
 Returns the minimum and maximum size particles from that system can be. 
-### setSize(min, max) / setSize(size)
-Sets the minimum and maximum possible size particles from that system can be or sets the exact size of all particles from that system.
+### setSize(min[, max])
+Sets the minimum and maximum size particles from this system will be, or, if only a min is specified the size of all particles from that system.
 
 ## Spread
 The angle at which particles can spread from the system.
@@ -56,7 +57,7 @@ The angle at which particles can spread from the system.
 
 Returns the minimum and maximum angle particles from that system can move towards.
 
-### setSpread(min, max) / setSpread(angle)
+### setSpread(min[, max])
 Sets the minimum and maximum angle particles from that system can move towards or sets the only angle particles from that system can move towards.
 
 ## Speed
@@ -68,7 +69,7 @@ The speed particles from that system can move at.
 |max|1|
 
 Returns the minimum and maximum possible speed of particles from that system.
-### setSpeed(min, max) / setSpeed(speed)
+### setSpeed(min[, max])
 Sets the minimum and maximum possible speed of particles from that system or sets the speed of all particles from that system.
 
 ## Thickness
@@ -82,17 +83,17 @@ A value of 0 means the particles will be filled in completely
 |max|0|
 
 Returns the minimum and maximum thickness of the lines drawing the shapes from that particle system. 
-### setThickness(min, max) / setThickness(thickness)
+### setThickness(min[, max])
 Sets the minimum and maximum thickness of the lines drawing the shapes from that particle system or sets the thickness of all lines drawing the shapes from that particle system.
 ## Colour
 The colour of a particle system's particles.
-### getColor() / getColour()
+### getColor/getColour()
 |Property|Default value|
 |----|-----|
 |colour|[playdate.graphics.kColorBlack](https://sdk.play.date/1.12.3/#f-graphics.setColor)|
 
 Returns the current colour as an int.
-### setColor([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor)) / setColour([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor))
+### setColor/setColour([colour](https://sdk.play.date/1.12.3/#f-graphics.setColor)) 
 Sets the colour of the particles from that system.
 ## Mode
 The particle draw mode of a particle system.
@@ -115,8 +116,8 @@ Only used by [Particles.modes.DISAPPEAR](#modes)
 |max|1|
 
 Returns the minimum and maximum lifespan particles from that system may last for
-### setLifespan(min, max) / setLifespan(lifespan)
-Sets the minimum and maximum lifespan of particles from that system or the lifespan of all particles from that system.
+### setLifespan(min[, max])
+Sets the minimum and maximum lifespan of particles from that system or, if only min is specified, the lifespan of all particles from that system.
 ## Decay
 How much a particle will decay by per frame.
 
@@ -156,8 +157,8 @@ The angular velocity of particles from a particle system.
 |max|0|
 
 Returns the possible angular velocity of particles spawned by that particle system.
-### setAngular(min, max) / setAngular(angular)
-Set the minimum and maximum angular velocity for particles from that particle system or the angular velocity of all particles in the system.
+### setAngular(min[, max])
+Set the minimum and maximum angular velocity for particles from that particle system or, if only a min is specified, the angular velocity of all particles in the system.
 ## Points
 The amount of points making up the particle system's shapes.
 ### getPoints()
@@ -167,8 +168,8 @@ The amount of points making up the particle system's shapes.
 |max|3|
 
 Returns the amount of points making up the particle system's shapes.
-### setPoints(min, max) / setPoints(points)
-Set the minimum and maximum amount of points for particles from that particle system or the amount of points for all particles in the system.
+### setPoints(min[, max])
+Set the minimum and maximum amount of points for particles from that particle system or, if only a min is specified, the amount of points for all particles in the system.
 
 # ParticleImage, ParticleImageBasic
 ParticleImages and ParticleImageBasics are both used to draw regular images as particles. ParticleImage is capable of rotating images while ParticleImageBasic is more performant. All [Particle](#particle-particlecircle) functions work for ParticleImages.
@@ -182,8 +183,8 @@ The angular velocity of particles from a particle system. Does not affect Partic
 |max|0|
 
 Returns the possible angular velocity of particles spawned by that particle system.
-### setAngular(min, max) / setAngular(angular)
-Set the minimum and maximum angular velocity for particles from that particle system or the angular velocity of all particles in the system.
+### setAngular(min[, max])
+Set the minimum and maximum angular velocity for particles from that particle system or, if only a min is specified, the angular velocity of all particles in the system.
 
 ## Image
 The image for all particles from that system.
