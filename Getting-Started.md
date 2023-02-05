@@ -32,7 +32,7 @@ This will create an effect that looks something like this:
 
 ![playdate-20230131-144652](https://user-images.githubusercontent.com/76883695/215879473-da36c571-96ee-4474-af32-86ec2bf41116.gif)
 
-There is a lot more you can do with this library with things like ParticlePolys and ParticleImages (coming eventually) so I hope you have fun messing with this
+There is a lot more you can do with this library with things like ParticlePolys and ParticleImages so I hope you have fun messing with this
 
 ![playdate-20230201-000033](https://user-images.githubusercontent.com/76883695/215965169-3f23262a-8857-46ce-b694-05637c384712.gif)
 
