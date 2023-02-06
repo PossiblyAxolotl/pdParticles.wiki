@@ -5,7 +5,7 @@ If a function returns multiple values you can get all of them as variables like 
 Arguments in [square brackets] are optional. For example, in `setSize(min[, max])` max is optional
 ## update()
 Updates and draws that particle system.
-# Particle, ParticleCircle
+# Particle, ParticleCircle, ParticlePixel
 Particle is the base class for all particle systems. ParticleCircle is a basic particle system type that can draw circles.
 
 ## clearParticles()
@@ -76,6 +76,8 @@ Sets the minimum and maximum possible speed of particles from that system or set
 The thickness of the lines drawing a particle.
 
 A value of 0 means the particles will be filled in completely
+
+does not affect ParticlePixels
 ### getThickness()
 |Property|Default value|
 |----|-----|
@@ -121,7 +123,7 @@ Sets the minimum and maximum lifespan of particles from that system or, if only 
 ## Decay
 How much a particle will decay by per frame.
 
-Only used by [Particles.modes.DECAY](#modes)
+Only used by [Particles.modes.DECAY](#modes), does not affect ParticlePixels
 ### getDecay()
 |Property|Default value|
 |----|-----|
@@ -159,6 +161,18 @@ The angular velocity of particles from a particle system.
 Returns the possible angular velocity of particles spawned by that particle system.
 ### setAngular(min[, max])
 Set the minimum and maximum angular velocity for particles from that particle system or, if only a min is specified, the angular velocity of all particles in the system.
+
+## Rotation
+The starting rotation of the particle system's particles.
+### getRotation()
+|Property|Default value|
+|----|-----|
+|min|0|
+|max|359|
+
+Returns the possible starting rotations of the particle system's particles.
+### setRotation(min[, max])
+Sets the possible starting rotations of the particle system's particles.
 ## Points
 The amount of points making up the particle system's shapes.
 ### getPoints()
@@ -172,7 +186,7 @@ Returns the amount of points making up the particle system's shapes.
 Set the minimum and maximum amount of points for particles from that particle system or, if only a min is specified, the amount of points for all particles in the system.
 
 # ParticleImage, ParticleImageBasic
-ParticleImages and ParticleImageBasics are both used to draw regular images as particles. ParticleImage is capable of rotating images while ParticleImageBasic is more performant. All [Particle](#particle-particlecircle) functions work for ParticleImages.
+ParticleImages and ParticleImageBasics are both used to draw regular images as particles. ParticleImage is capable of rotating images while ParticleImageBasic is more performant. All [Particle](#particle-particlecircle) functions work for ParticleImages, however they are not affected by thickness or colour.
 
 ## Angular
 The angular velocity of particles from a particle system. Does not affect ParticleImageBasics
@@ -185,7 +199,17 @@ The angular velocity of particles from a particle system. Does not affect Partic
 Returns the possible angular velocity of particles spawned by that particle system.
 ### setAngular(min[, max])
 Set the minimum and maximum angular velocity for particles from that particle system or, if only a min is specified, the angular velocity of all particles in the system.
+## Rotation
+The starting rotation of the particle system's particles.
+### getRotation()
+|Property|Default value|
+|----|-----|
+|min|0|
+|max|359|
 
+Returns the possible starting rotations of the particle system's particles.
+### setRotation(min[, max])
+Sets the possible starting rotations of the particle system's particles.
 ## Image
 The image for all particles from that system.
 ### getImage()
