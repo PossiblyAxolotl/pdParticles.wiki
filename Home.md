@@ -1,6 +1,6 @@
 # Welcome!
 Welcome to the documentation for the Playdate pdParticles library!
-I haven't got much to say here but if you have any questions please feel free to ask me over [email](mailto:possiblyaxolotl@gmail.com), in the Playdate Squad Discord server, or in [my Discord server](https://www.discord.com/invite/zK4J8p4). Also if you use this library, while it's not required, it would be nice to credit me or link back to this repo so others can use pdParticles too.
+I haven't got much to say here but if you have any questions please feel free to ask me over [email](mailto:possiblyaxolotl@gmail.com), in the [discussion tab](https://github.com/PossiblyAxolotl/pdParticles/discussions), in the Playdate Squad Discord server, or in [my Discord server](https://www.discord.com/invite/zK4J8p4). Also if you use this library, while it's not required, it would be nice to credit me or link back to this repo so others can use pdParticles too.
 
 If you're interested in donating to me you can do so on my [itch.io](https://possiblyaxolotl.itch.io) or through [Stripe](https://donate.stripe.com/8wM3eba7y02L6GIaEG) directly.
 
