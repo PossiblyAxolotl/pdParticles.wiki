@@ -5,28 +5,56 @@
 
 3. In your main.lua file add:
 
-`import "CoreLibs/graphics"`
+```lua
+import "CoreLibs/graphics"
 
-`import "coreLibs/object"`
+import "coreLibs/object"
 
-`import "pdParticles"`
+import "pdParticles"
+```
 
 # Making a Particle
 To create a new particle create a variable using the ParticleCircle class. Also give it an x and y position somewhere on the screen
 
-`local p = ParticleCircle(200, 120)`
+```lua
+local p = ParticleCircle(200, 120)
+```
 
 You can modify all of the values with the functions detailed in the [classes](https://github.com/PossiblyAxolotl/pdParticles/wiki/Classes) page.
 
-to make all particles the same size use the setSize function with 1 argument: `p:setSize(1)`
+to make all particles the same size use the setSize function with 1 argument: 
+```lua 
+p:setSize(1)
+```
 
-To make your particles vary in size, still use the setSize function but with 2 arguments to give it a range: `p:setSize(15, 25)`
+To make your particles vary in size, still use the setSize function but with 2 arguments to give it a range: 
+```lua
+p:setSize(15, 25)
+```
 
-The particle mode decides whether the particle will disappear or stay until removed. By using the [DECAY](https://github.com/PossiblyAxolotl/pdParticles/wiki/Classes#modes) particle mode, particles will shrink rapidly until they disappear. `p:setMode(Particles.modes.DECAY)`
+The particle mode decides whether the particle will disappear or stay until removed. By using the [DECAY](https://github.com/PossiblyAxolotl/pdParticles/wiki/Classes#modes) particle mode, particles will shrink rapidly until they disappear. 
+```lua
+p:setMode(Particles.modes.DECAY)
+```
 
-Finally I will set the speed the particles move at. This one can also take in a range. `p:setSpeed(3, 7)`
+Finally I will set the speed the particles move at. This one can also take in a range. 
+```lua
+p:setSpeed(3, 7)
+```
 
-Now we can spawn our particle by typing `p:add(20)` to create 20 particles with those parameters and call `p:update()` every frame to update the particles. If you have multiple systems you can also call `Particles:update()` instead to update all of them.
+Now we can spawn our particle by typing 
+```lua 
+p:add(20)
+```
+to create 20 particles with those parameters and call 
+```lua
+p:update()
+``` 
+every frame to update the particles. If you have multiple systems you can also call 
+```lua 
+Particles:update()
+``` 
+instead to update all of them.
 
 This will create an effect that looks something like this:
 
