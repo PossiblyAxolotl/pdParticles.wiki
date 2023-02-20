@@ -251,3 +251,14 @@ Updates all particle systems.
 
 ### clearAll()
 Clears all particle systems (does not delete them, only removes their particles).
+
+## Precision
+Some values like speed would work with numbers below 0 but because of Lua's math.random function it requires integers. These values are multiplied by the precision value so if you set it to 0.1 then setting the speed to 12 would actually give you a speed of 1.2
+### getPrecision()
+|Property|Default Value|
+|----|----|
+|prec|1|
+
+Gets the precision value
+### setPrecision(prec)
+Sets the precision value
