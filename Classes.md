@@ -11,6 +11,9 @@ Particle is the base class for all particle systems. ParticleCircle is a basic p
 ## clearParticles()
 Clears all particles from that particle system.
 
+## remove()
+Removes the particle system from the internal particle table, prepares it for garbage collection.
+
 ## getParticles()
 |Property|Default value|
 |----|-----|
@@ -251,6 +254,9 @@ Updates all particle systems.
 
 ### clearAll()
 Clears all particle systems (does not delete them, only removes their particles).
+
+### removeAll()
+Removes all particle systems from the internal particle table and prepares them for garbage collection.
 
 ## Precision
 Some values like speed would work with numbers below 1 but because of Lua's math.random function it requires integers. These values are multiplied by the precision value so if you set it to 0.1 then setting the speed to 12 would actually give you a speed of 1.2
