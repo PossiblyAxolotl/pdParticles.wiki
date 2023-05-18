@@ -20,3 +20,7 @@ If I'm missing any let me know with my contact info on the footer at the bottom 
 [Shopping Spree](https://possiblyaxolotl.itch.io/shopping-spree)
 
 ![WBFY8V](https://user-images.githubusercontent.com/76883695/215888510-37117bfe-ee91-4b46-a821-bf21f539485c.gif)
+
+[Stream](https://simply-in-dev.itch.io/stream)
+
+![](https://img.itch.zone/aW1hZ2UvMjAxNjIxNS8xMTkyNjEzOS5naWY=/original/ZW4TKT.gif)
