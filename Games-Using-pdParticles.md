@@ -17,6 +17,10 @@ If I'm missing any let me know with my contact info on the footer at the bottom 
 
 ![lQL+bS](https://github.com/PossiblyAxolotl/pdParticles/assets/76883695/b3c4e689-3022-4875-b512-3f19d38069c6)
 
+[NobleEngine Example Project](https://gammagames.itch.io/noble-engine-example-project)
+
+![playdate-20230628-013056](https://github.com/PossiblyAxolotl/pdParticles/assets/76883695/0ca011ee-19dc-4000-90e0-3b9e45f74e83)
+
 [Rocket Bytes](https://possiblyaxolotl.itch.io/rocketbytes)
 
 ![MQlfH0](https://user-images.githubusercontent.com/76883695/215888232-99bfce9e-17dd-4a43-823b-bd6fc45d037a.gif)
