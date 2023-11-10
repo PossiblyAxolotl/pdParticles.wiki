@@ -13,6 +13,10 @@ If I'm missing any let me know with my contact info on the footer at the bottom 
 
 ![6TnYLZ](https://user-images.githubusercontent.com/76883695/221260797-0fbdbbf1-033d-4ce5-8deb-4511855596a1.gif)
 
+[Go Noodle](https://sloflo2.itch.io/go-noodle)
+
+![zyrlj1](https://github.com/PossiblyAxolotl/pdParticles/assets/76883695/4507a84d-6dce-4679-b941-aa31852747bc)
+
 [Lights Out](https://possiblyaxolotl.itch.io/lights-out)
 
 ![lQL+bS](https://github.com/PossiblyAxolotl/pdParticles/assets/76883695/b3c4e689-3022-4875-b512-3f19d38069c6)
